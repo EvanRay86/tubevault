@@ -1,0 +1,37 @@
+TubeVault — Your YouTube Brain
+
+Stop losing track of everything you watch. TubeVault gives YouTube power users the tools that should have been built in from day one.
+
+TIMESTAMPED NOTES
+Save notes at any point in a video. Press Alt+N or click the note button in the player controls. Your notes appear as markers on the progress bar — click any marker to jump right back to that moment. Search across all your notes from every video you've ever annotated.
+
+SMART WATCH HISTORY
+YouTube's built-in history is a mess. TubeVault tracks what you watch with real data — how much of each video you actually watched, which channels you spend time on, and when. Search, filter by date range, video length, or completion status. Find that video you watched last week but can't remember the name of.
+
+PLAYLIST POWER TOOLS
+Sort any playlist by duration, title, or default order. Filter by video length (short, medium, long) or watched status. See total playlist duration at a glance. The controls YouTube playlists should have had from the start.
+
+WATCH TIME DASHBOARD
+See where your time actually goes. Daily watch time bar charts, top channels ranked by hours watched, video length distribution, and completion stats. Weekly, monthly, or all-time views. Know your habits.
+
+FEATURES:
+• Timestamped notes with one-click save (Alt+N shortcut)
+• Visual markers on the YouTube progress bar
+• Full-text search across all notes and watch history
+• Watch history with filters: date, channel, duration, completion
+• Playlist sorting and filtering
+• Watch time analytics dashboard
+• All data stored locally — your data stays on your device
+• Dark theme matching YouTube's design
+• Zero tracking, zero ads
+
+PRIVACY:
+TubeVault stores everything locally in your browser. No data is sent to any server. No accounts required. No tracking. Your notes and watch history are yours alone.
+
+KEYBOARD SHORTCUTS:
+• Alt+N — Add a note at the current timestamp
+• Enter — Save note
+• Escape — Cancel note
+• Shift+Enter — New line in note
+
+Coming soon: distraction controls, channel intelligence, video summaries, and export tools.
